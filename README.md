@@ -36,4 +36,3 @@ npm run build
 
 Браузерные тесты: `npx playwright install chromium`, затем `npm run test:e2e`.
 
-Публикация на GitHub Pages настроена через GitHub Actions.
